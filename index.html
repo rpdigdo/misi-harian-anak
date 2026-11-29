@@ -1744,11 +1744,11 @@
        Daftar ini dipakai ulang buat libur berikutnya: cukup tambahkan
        tanggal-tanggal libur baru ke PAUSE_DATES (satu blok libur =
        tanggal-tanggal berurutan) dan sesuaikan PAUSE_NAMA.
-       Libur saat ini: Libur Ujian Sumatif, 30 Nov – 6 Des 2026. */
+       Libur saat ini: Libur Ujian Sumatif, 29 Nov – 6 Des 2026. */
     const PAUSE_NAMA = "Libur Ujian Sumatif";
     const PAUSE_DATES = [
-      "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03",
-      "2026-12-04", "2026-12-05", "2026-12-06"
+      "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02",
+      "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"
     ];
     const PAUSE_SET = new Set(PAUSE_DATES);
 
@@ -1862,7 +1862,7 @@
       const hariIni = hariIniKey();
       /* Jangkar hitungan = hari aktif terakhir yang relevan. Kalau hari ini
          tanggal libur, jangkar mundur ke hari aktif terakhir sebelum blok
-         libur (mis. 29 Nov buat Libur Ujian 30 Nov–6 Des) — makanya streak
+         libur (28 Nov buat Libur Ujian 29 Nov–6 Des) — makanya streak
          yang tampil selama libur sama persis dengan nilai di hari aktif
          terakhir itu: tidak 0, tidak reset. */
       let jangkar = hariIni;
