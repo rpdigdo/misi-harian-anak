@@ -404,11 +404,11 @@
 
       /* ---------- Sunday Logic (adapted from the approved trial) ---------- */
 #logicScreen{
-    --bg:#FFF8E7; --card:#FFFFFF; --ink:#333333; --muted:#6B6250;
+    --bg:#FFF8E7; --card:#FFFFFF; --ink:#333333; --muted:#4A4232;
     --line:#E7DCC3; --line-dark:#D8C69A;
-    --green:#58CC02; --green-dark:#357A00; --green-soft:#E4F7D4;
-    --blue:#1CB0F6; --blue-dark:#0B6FA4; --blue-soft:#DDF3FE;
-    --red:#FF4B4B; --red-dark:#C62828; --red-soft:#FFE3E3;
+    --green:#58CC02; --green-dark:#2A6200; --green-soft:#E4F7D4;
+    --blue:#1CB0F6; --blue-dark:#074E73; --blue-soft:#DDF3FE;
+    --red:#FF4B4B; --red-dark:#A81F1F; --red-soft:#FFE3E3;
     --yellow:#FFC800; --yellow-soft:#FFF3D6;
     --orange:#FF9600; --purple:#A560E8;
     --ok:#2E9E00; --bad:#D92D20;
@@ -444,20 +444,20 @@
   .progress-level{margin-left:auto; font-weight:900; color:var(--muted)}
   .dots{display:flex; gap:2px; margin-left:auto}
   .dot-btn{width:36px; height:44px; border:none; background:none; padding:0; display:flex; align-items:center; justify-content:center; border-radius:12px}
-  .dot{width:17px; height:17px; border-radius:50%; background:#E3D7BC; border:2.5px solid #C9B98F; display:block}
+  .dot{width:17px; height:17px; border-radius:50%; background:#D8C69A; border:2.5px solid #A68F5C; display:block}
   .dot-btn.done .dot{background:var(--green); border-color:var(--green-dark)}
   .dot-btn.current .dot{background:var(--blue); border-color:var(--blue-dark); box-shadow:0 0 0 3px var(--blue-soft)}
   .results-link{min-height:44px; border:none; background:none; color:var(--blue-dark); font-weight:900; font-size:16px; padding:6px 8px; text-decoration:underline; text-underline-offset:3px}
 
   /* Card */
   #logicScreen .card{
-    background:var(--card); border:2.5px solid var(--line); border-radius:24px;
+    background:var(--card); color:var(--ink); border:2.5px solid var(--line); border-radius:24px;
     box-shadow:0 5px 0 var(--line); padding:20px 18px 22px; margin-bottom:14px;
   }
   .card-head{display:flex; align-items:flex-start; gap:10px; flex-wrap:wrap}
   h2{font-family:"Fredoka","Nunito",sans-serif; font-size:28px; line-height:1.1; margin:0; flex:1; min-width:180px}
   #logicScreen .score-chip{
-    background:var(--yellow-soft); border:2.5px solid var(--yellow); color:#7A5A00;
+    background:var(--yellow-soft); border:2.5px solid var(--yellow); color:#5C4500;
     font-weight:900; border-radius:999px; padding:5px 14px; font-size:16px; white-space:nowrap;
   }
   .instruction{font-size:19px; font-weight:800; margin:8px 0 14px}
@@ -466,7 +466,7 @@
     padding:12px 14px 14px; margin-bottom:14px;
   }
   #logicScreen .example-tag{
-    display:inline-block; background:var(--orange); color:#3D2700; font-weight:900; font-size:14px;
+    display:inline-block; background:var(--orange); color:#2E1D00; font-weight:900; font-size:14px;
     border-radius:999px; padding:2px 12px; margin-bottom:10px; letter-spacing:.4px;
   }
   .example-body{display:flex; align-items:center; gap:14px; flex-wrap:wrap; font-weight:800; font-size:16px}
@@ -484,7 +484,7 @@
   }
   .hint{min-height:26px; font-weight:900; color:var(--blue-dark); font-size:17px; margin:14px 0 0; text-align:center}
   .feedback{border-radius:16px; padding:12px 16px; font-weight:900; font-size:18px; margin-top:14px; text-align:center; scroll-margin-bottom:130px}
-  .feedback.good{background:var(--green-soft); border:2.5px solid var(--green); color:#2C6600}
+  .feedback.good{background:var(--green-soft); border:2.5px solid var(--green); color:#1F4D00}
   .feedback.try{background:var(--blue-soft); border:2.5px solid var(--blue); color:#084E73}
 
   /* Bottom nav (in flow, so it never covers activity content) */
@@ -495,7 +495,7 @@
     margin:0 -2px;
   }
   #logicScreen .nav-btn{
-    min-height:56px; border-radius:18px; border:2.5px solid var(--line-dark); background:#fff;
+    min-height:56px; border-radius:18px; border:2.5px solid var(--line-dark); background:#fff; color:var(--ink);
     font-weight:900; font-size:18px; padding:8px 20px; box-shadow:0 4px 0 var(--line-dark);
     transition:transform .08s ease, box-shadow .08s ease;
     display:inline-flex; align-items:center; justify-content:center; gap:7px;
@@ -544,7 +544,7 @@
     align-items:center; justify-content:center; font-weight:900; font-size:17px; position:relative;
   }
   .chip.next{outline:4px solid var(--blue-dark); outline-offset:2px}
-  .chip.done{opacity:.45}
+  .chip.done{opacity:.6}
   .dots-stage{position:relative; width:min(100%,400px); aspect-ratio:1; margin:0 auto; background:#FDFBF4; border:2.5px solid var(--line); border-radius:20px}
   .dots-stage svg{position:absolute; inset:0; width:100%; height:100%}
   #logicScreen .dot-hit{
@@ -626,7 +626,7 @@
   .map-grid{display:grid; gap:3px; width:min(100%,470px); margin:0 auto}
   .map-head{display:flex; align-items:center; justify-content:center; font-weight:900; font-size:16px; color:var(--muted); min-height:26px}
   #logicScreen .map-cell{
-    position:relative; aspect-ratio:1; border:2px solid #C9DCE8; border-radius:8px; padding:0;
+    position:relative; aspect-ratio:1; border:2px solid #9FBFD6; border-radius:8px; padding:0;
     background:#EFF8FE; display:flex; align-items:center; justify-content:center; min-height:0;
   }
   .map-cell.alt{background:#FFFFFF}
@@ -676,7 +676,7 @@
     position:absolute; border:none; background:transparent; padding:0; border-radius:14px;
     transform:translate(-50%,-50%);
   }
-  .slot-hit.ready{box-shadow:inset 0 0 0 3px rgba(11,111,164,.45)}
+  .slot-hit.ready{box-shadow:inset 0 0 0 3px rgba(7,78,115,.55)}
   .slot-hit:focus-visible{outline:3px solid var(--blue-dark); outline-offset:-3px}
   .tray{display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:16px}
   #logicScreen .piece-btn{
@@ -694,7 +694,7 @@
     border-radius:999px; padding:6px 18px; font-weight:900; font-size:18px; border:2.5px solid #333;
   }
   .meta-chip.start{background:var(--blue-soft); color:var(--blue-dark); border-color:var(--blue-dark)}
-  .meta-chip.target{background:var(--yellow-soft); color:#7A5A00; border-color:var(--yellow)}
+  .meta-chip.target{background:var(--yellow-soft); color:#5C4500; border-color:var(--yellow)}
   .path-rows{display:flex; flex-direction:column; width:min(100%,520px); margin:0 auto}
   .path-row{display:flex; align-items:center}
   .path-row.rtl{flex-direction:row-reverse}
@@ -735,7 +735,7 @@
     color:var(--blue-dark); display:flex; align-items:center; justify-content:center; flex:none; font-size:16px;
   }
   .summary-row .s-score{margin-left:auto; white-space:nowrap}
-  .s-score.good{color:var(--green-dark)} .s-score.mid{color:#9A6B00} .s-score.low{color:var(--red-dark)} .s-score.none{color:var(--muted); font-size:15px}
+  .s-score.good{color:var(--green-dark)} .s-score.mid{color:#6B4A00} .s-score.low{color:var(--red-dark)} .s-score.none{color:var(--muted); font-size:15px}
 
   @media (prefers-reduced-motion: reduce){
     *{transition:none !important; animation:none !important}
@@ -743,7 +743,7 @@
   }
 
       #logicScreen .q-row .q-text{font-size:17px; margin:0}
-      #logicScreen{--muted:#6B6250}
+      #logicScreen{--muted:#4A4232}
       @media (prefers-color-scheme: dark){
         #logicScreen .lock-hint{color:var(--ink-soft)}
         #logicScreen .progress-level{color:var(--ink-soft)}
@@ -2337,27 +2337,27 @@
               {
                 "name": "Red",
                 "hex": "#FF2B2B",
-                "text": "#fff"
+                "text": "#1F1F1F"
               },
               {
                 "name": "Orange",
                 "hex": "#FF9600",
-                "text": "#fff"
+                "text": "#1F1F1F"
               },
               {
                 "name": "Yellow",
                 "hex": "#FFC800",
-                "text": "#333"
+                "text": "#1F1F1F"
               },
               {
                 "name": "Cyan",
                 "hex": "#00B8D9",
-                "text": "#333"
+                "text": "#1F1F1F"
               },
               {
                 "name": "Purple",
                 "hex": "#A560E8",
-                "text": "#fff"
+                "text": "#1F1F1F"
               }
             ],
             "rows": [
@@ -4051,22 +4051,22 @@ var LG_ARROWS = { left:"\u2190", right:"\u2192", up:"\u2191", down:"\u2193", "up
 var LG_ARROW_NAMES = { left:"Left arrow", right:"Right arrow", up:"Up arrow", down:"Down arrow", "up-right":"Up-right arrow" };
 
 var LG_DOT_COLORS = [
-  {name:"red", hex:"#FF2B2B", text:"#fff"},
-  {name:"orange", hex:"#FF7A00", text:"#fff"},
-  {name:"yellow", hex:"#FFD400", text:"#333"},
-  {name:"green", hex:"#00B050", text:"#fff"},
+  {name:"red", hex:"#FF2B2B", text:"#1F1F1F"},
+  {name:"orange", hex:"#FF7A00", text:"#1F1F1F"},
+  {name:"yellow", hex:"#FFD400", text:"#1F1F1F"},
+  {name:"green", hex:"#00B050", text:"#1F1F1F"},
   {name:"blue", hex:"#0066FF", text:"#fff"},
   {name:"purple", hex:"#8A2BE2", text:"#fff"},
-  {name:"pink", hex:"#FF4FA3", text:"#fff"},
-  {name:"cyan", hex:"#00B8D9", text:"#333"},
-  {name:"lime", hex:"#7AC70C", text:"#333"},
+  {name:"pink", hex:"#FF4FA3", text:"#1F1F1F"},
+  {name:"cyan", hex:"#00B8D9", text:"#1F1F1F"},
+  {name:"lime", hex:"#7AC70C", text:"#1F1F1F"},
   {name:"brown", hex:"#A0522D", text:"#fff"},
   {name:"teal", hex:"#008080", text:"#fff"},
   {name:"magenta", hex:"#C2189B", text:"#fff"},
   {name:"navy", hex:"#1A3A8F", text:"#fff"},
-  {name:"olive", hex:"#6B8E00", text:"#fff"},
+  {name:"olive", hex:"#6B8E00", text:"#1F1F1F"},
   {name:"maroon", hex:"#8B1E3F", text:"#fff"},
-  {name:"sky", hex:"#4FC3F7", text:"#333"}
+  {name:"sky", hex:"#4FC3F7", text:"#1F1F1F"}
 ];
 
 var LG_META = [
@@ -4094,9 +4094,9 @@ function lgExampleHTML(id){
   }
   if(id === "dots"){
     return '<span aria-hidden="true" style="display:flex;gap:6px;align-items:center">'
-      + '<span class="chip" style="background:#FF2B2B;color:#fff;width:38px;height:38px">1</span>'
+      + '<span class="chip" style="background:#FF2B2B;color:#1F1F1F;width:38px;height:38px">1</span>'
       + '<span class="chip" style="background:#0066FF;color:#fff;width:38px;height:38px">2</span>'
-      + '<span class="chip" style="background:#00B050;color:#fff;width:38px;height:38px">3</span></span>'
+      + '<span class="chip" style="background:#00B050;color:#1F1F1F;width:38px;height:38px">3</span></span>'
       + '<svg width="110" height="76" viewBox="0 0 110 76" aria-hidden="true">'
       + '<polyline points="18,58 55,18 92,58" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'
       + '<circle cx="18" cy="58" r="13" fill="#FF2B2B" stroke="#333" stroke-width="3"/>'
@@ -4341,7 +4341,7 @@ function lgRenderColor(i, st, marks){
     row.split("").forEach(function(ch, c){
       var idx = r*cols+c, fill = ans.fills[idx];
       var bg = fill ? d.palette[fill-1].hex : "#FFFFFF";
-      var fg = fill ? d.palette[fill-1].text : "#8A7B57";
+      var fg = fill ? d.palette[fill-1].text : "#4A3F28";
       var markCls = st.showMarks ? (marks[idx] ? " mark-ok" : " mark-bad") : "";
       cells += '<button type="button" class="color-cell'+markCls+'" style="background:'+bg+';color:'+fg
         + '" data-action="cell" data-idx="'+idx+'" data-fid="cell-'+idx
@@ -4379,13 +4379,30 @@ function lgRenderDots(i, st, marks){
     lines += '<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]
       + '" stroke="'+stroke+'" stroke-width="'+w+'" stroke-linecap="round"/>';
   }
+  /* Titik bisa berimpit persis (mis. titik penutup gambar di posisi
+     titik awal). Lapisan tombol diatur supaya warna yang disebut
+     petunjuk selalu terlihat dan bisa diketuk: titik berikutnya yang
+     harus diketuk paling atas, lalu titik asli yang belum diketuk,
+     lalu yang sudah diketuk, dan titik pengecoh paling bawah.
+     Titik berimpit diberi cincin supaya kelihatan ada titik lain
+     yang bersembunyi di bawahnya. */
+  var posCounts = {};
+  allDots.forEach(function(dot){
+    var k = dot.point[0] + "," + dot.point[1];
+    posCounts[k] = (posCounts[k] || 0) + 1;
+  });
   var buttons = allDots.map(function(dot, idx){
     var pos = ans.path.indexOf(idx);
     var tapped = pos !== -1;
+    var stacked = posCounts[dot.point[0] + "," + dot.point[1]] > 1;
+    var z = dot.decoy ? 1 : (idx === ans.path.length ? 4 : (tapped ? 2 : 3));
     var markCls = "";
     if(st.showMarks && tapped) markCls = marks.dotPos[pos] ? " mark-ok" : " mark-bad";
     return '<button type="button" class="dot-hit'+(tapped?" tapped":"")+markCls
       + '" style="left:'+(dot.point[0]/320*100)+'%;top:'+(dot.point[1]/320*100)+'%;background:'+dot.hex
+      + ';z-index:'+z
+      + (stacked && !dot.decoy && !st.showMarks
+          ? ';box-shadow:0 3px 0 rgba(51,51,51,.55),0 0 0 5px #FDFBF4,0 0 0 8px #333333' : '')
       + '" data-action="dot" data-idx="'+idx+'" data-fid="dot-'+idx
       + '" aria-label="'+dot.name+' dot'+(tapped ? ", tapped step "+(pos+1) : "")+'">'
       + (tapped ? '<span class="step-badge">'+(pos+1)+'</span>' : "") + '</button>';
@@ -4393,7 +4410,18 @@ function lgRenderDots(i, st, marks){
 
   var hint;
   if(ans.path.length >= d.points.length) hint = "All dots tapped. Press Check to see your picture.";
-  else hint = "Next, tap the " + LG_DOT_COLORS[ans.path.length].name + " dot. (" + ans.path.length + " of " + d.points.length + " tapped)";
+  else {
+    hint = "Next, tap the " + LG_DOT_COLORS[ans.path.length].name + " dot. (" + ans.path.length + " of " + d.points.length + " tapped)";
+    var nextPoint = d.points[ans.path.length];
+    var sharesSpot = d.points.some(function(p, pi){
+      return pi !== ans.path.length && p[0] === nextPoint[0] && p[1] === nextPoint[1];
+    });
+    if(sharesSpot){
+      hint += ans.path.length === d.points.length - 1
+        ? " It was hiding under the first dot."
+        : " The ring means the last dot is hiding under it.";
+    }
+  }
 
   return '<div class="chips"><span class="sr-only">Tap in this order: '+orderNames+'.</span>'+chips+'</div>'
     + '<div class="dots-stage"><svg viewBox="0 0 320 320" aria-hidden="true">'+lines+'</svg>'+buttons+'</div>'
@@ -4488,9 +4516,9 @@ function lgRenderComplete(i, st, marks){
       if(seg.kind === "missing" && on) workLines += lgSegLine(seg, "#2E9E00", 6, false);
       else if(seg.kind === "missing" && !on) workLines += lgSegLine(seg, "#D92D20", 5, true);
       else if(seg.kind === "decoy" && on) workLines += lgSegLine(seg, "#D92D20", 6, false);
-      else workLines += lgSegLine(seg, "#C9CDD2", 4, true);
+      else workLines += lgSegLine(seg, "#9AA0A6", 4, true);
     } else {
-      workLines += on ? lgSegLine(seg, "#0B6FA4", 6, false) : lgSegLine(seg, "#9AA0A6", 4, true);
+      workLines += on ? lgSegLine(seg, "#074E73", 6, false) : lgSegLine(seg, "#5F6B73", 4, true);
     }
   });
 
@@ -4771,8 +4799,25 @@ function lgFeedbackHTML(st){
     + msg + '<br>' + scoreLine + '</div>';
 }
 
+/* Hasil resmi sesi ini dari data tersimpan (skorPertama +
+   aktivitasPertama), sama seperti beranda dan arsip. Kalau datanya
+   dikoreksi, tampilan hasil Logic ikut koreksi itu; skor percobaan
+   ulang tidak menimpanya. */
+function lgStoredResult(){
+  var h = db.hasil[logicAktif.id];
+  if(!h || !Array.isArray(h.aktivitasPertama)) return null;
+  var persen = LG_META.map(function(m){
+    var a = h.aktivitasPertama.filter(function(x){ return x.id === m.id; })[0];
+    return a && typeof a.persen === "number" ? a.persen : null;
+  });
+  if(persen.indexOf(null) !== -1) return null;
+  return {persen:persen, total:skorResmi(h)};
+}
+
 function lgRenderActivity(i){
   var st = lgActState(i), meta = LG_META[i];
+  var storedAct = lgStoredResult();
+  var chipScore = storedAct ? storedAct.persen[i] : st.firstScore;
   var marks = st.showMarks ? lgScoreActivity(i).marks : null;
   var checked = st.firstScore !== null;
   var lockSVG = '<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
@@ -4799,7 +4844,7 @@ function lgRenderActivity(i){
     + '</div>'
     + '<section class="card" aria-label="'+meta.title+'">'
     + '<div class="card-head"><h2>'+meta.title+'</h2>'
-    + (st.firstScore !== null ? '<span class="score-chip">First check: '+st.firstScore+'%</span>' : '')
+    + (chipScore !== null ? '<span class="score-chip">First check: '+chipScore+'%</span>' : '')
     + '</div>'
     + '<p class="instruction">'+meta.instruction+'</p>'
     + '<div class="example"><span class="example-tag">EXAMPLE</span>'
@@ -4820,7 +4865,10 @@ function lgRenderActivity(i){
 function lgRenderSummary(){
   var scores = L().acts.map(function(a){ return a.firstScore; });
   var checked = scores.filter(function(s){ return s !== null; }).length;
-  var total = Math.round(scores.reduce(function(sum, s){ return sum + (s||0); }, 0)/8);
+  var stored = checked === 8 ? lgStoredResult() : null;
+  if(stored) scores = stored.persen;
+  var total = stored && typeof stored.total === "number" ? stored.total
+    : Math.round(scores.reduce(function(sum, s){ return sum + (s||0); }, 0)/8);
   var praise;
   if(checked < 8) praise = "Check every activity to finish your score. Tap an activity to go back.";
   else if(total >= 90) praise = "Amazing work! You are a logic star.";
